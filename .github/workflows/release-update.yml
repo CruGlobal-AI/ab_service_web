@@ -1,0 +1,130 @@
+name: Release Update Branch
+# Lands a CI/update/* branch (one commit of rebuilt web files) on the base branch, bumps
+# `version` and tags it, in one atomic push.
+#
+# Several updates (platform web, PWA, designer) can pass their tests at the same time.
+# The version is computed from the base branch *at push time*, and a rejected push
+# (another update landed first) starts over from the new base. This replaces
+# bump-version.yml + branch-merge-release.yml for updates: those bumped the version on
+# the update branch, so two parallel updates got the same version, and the merge
+# failed once the base had moved.
+on:
+  workflow_call:
+    inputs:
+      branch:
+        description: Update branch to land (its tip commit is cherry-picked)
+        required: true
+        type: string
+      base:
+        description: Branch to land it on (master/develop)
+        required: true
+        type: string
+      type:
+        description: semver increment (patch/minor)
+        type: string
+        default: patch
+      pre_release:
+        description: Pre-release id (e.g. dev), empty for a normal release
+        type: string
+        required: false
+      platform_ver:
+        description: Version of the webpack repo that was built
+        type: string
+        required: true
+      build_meta_prefix:
+        type: string
+        required: true
+      body:
+        description: Release notes
+        type: string
+        required: true
+    outputs:
+      new_version:
+        value: ${{ jobs.release.outputs.new_version }}
+jobs:
+  call-generate-build-meta:
+    name: Meta
+    uses: CruGlobal-AI/ab-workflows/.github/workflows/generate-build-meta.yml@main
+    with:
+      version: ${{ inputs.platform_ver }}
+      identifier: ${{ inputs.build_meta_prefix }}
+
+  release:
+    name: Land, Version & Release
+    runs-on: ubuntu-latest
+    needs: call-generate-build-meta
+    permissions:
+      contents: write
+    outputs:
+      new_version: ${{ steps.land.outputs.new_version }}
+    env:
+      BRANCH: ${{ inputs.branch }}
+      BASE: ${{ inputs.base }}
+      TYPE: ${{ inputs.type }}
+      PRE: ${{ inputs.pre_release }}
+      NEW_META: ${{ needs.call-generate-build-meta.outputs.build }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.base }}
+
+      - run: npm i semver -g
+
+      - name: Land on ${{ inputs.base }}
+        id: land
+        run: |
+          git config user.name "github-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Depth 2 so the cherry-pick has the update commit's parent tree.
+          git fetch --depth=2 origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+          UPDATE=$(git rev-parse "origin/$BRANCH")
+
+          for attempt in 1 2 3 4 5 6; do
+            git fetch --depth=1 origin "$BASE"
+            git reset --hard FETCH_HEAD
+            if ! git cherry-pick "$UPDATE"; then
+              echo "::error::$BRANCH does not apply cleanly on $BASE. Land it by hand."
+              git cherry-pick --abort || true
+              exit 1
+            fi
+
+            CURRENT=$(cat version)
+            if [ -z "$PRE" ]; then
+              NEXT=$(semver -i "$TYPE" "$CURRENT")
+            else
+              NEXT=$(semver "$CURRENT" -i "pre$TYPE" --preid "$PRE" -n false)
+            fi
+            # Keep the existing d/p/c build meta, replacing the one this update changed.
+            META=$(CURRENT="$CURRENT" node -e '
+              const existing = (process.env.CURRENT.split("+")[1] || "").split(".");
+              const fresh = (process.env.NEW_META || "").split(".");
+              const out = ["d", "p", "c"].map(id => fresh.find(x => x[0] == id) ?? existing.find(x => x[0] == id));
+              console.log(out.filter(x => x).join("."));')
+            NEW="$NEXT${META:++$META}"
+
+            echo "$NEW" > version
+            git commit -qam "Update version $NEW"
+            git tag "v$NEW"
+            if git push --atomic origin "HEAD:refs/heads/$BASE" "refs/tags/v$NEW"; then
+              echo "new_version=$NEW" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt), retrying on the new $BASE"
+            git tag -d "v$NEW"
+            sleep $((attempt * 5 + RANDOM % 10))
+          done
+          echo "::error::Could not land $BRANCH on $BASE"
+          exit 1
+
+      - name: Create release on GitHub
+        uses: ncipollo/release-action@v1
+        with:
+          tag: v${{ steps.land.outputs.new_version }}
+          body: ${{ inputs.body }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Delete branch ${{ inputs.branch }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH"
