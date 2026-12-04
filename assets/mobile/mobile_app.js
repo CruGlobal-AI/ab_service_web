@@ -2113,6 +2113,8 @@ ___CSS_LOADER_EXPORT___.push([module.id, "/* Material Icons Font (for MD theme) 
 var map = {
 	"./af": 25177,
 	"./af.js": 25177,
+	"./am-et": 94096,
+	"./am-et.js": 94096,
 	"./ar": 61509,
 	"./ar-dz": 41488,
 	"./ar-dz.js": 41488,
@@ -2307,6 +2309,8 @@ var map = {
 	"./pa-in.js": 29849,
 	"./pl": 94418,
 	"./pl.js": 94418,
+	"./ps": 57347,
+	"./ps.js": 57347,
 	"./pt": 79834,
 	"./pt-br": 48303,
 	"./pt-br.js": 48303,
@@ -14721,6 +14725,7 @@ var Views = {};
    __webpack_require__(/*! ../platform/mobile/ABMobileViewFormTextbox */ 92414),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewLabel */ 12826),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewGrid */ 94182),
+   __webpack_require__(/*! ../platform/mobile/ABMobileViewMenu */ 13049),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewList */ 78614),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewTimeline */ 7197),
 ].forEach((v) => {
@@ -23548,6 +23553,7 @@ class ABMobileViewCore extends _platform_ABMLClass__WEBPACK_IMPORTED_MODULE_0__[
                [
                   "button",
                   "label",
+                  "mobile-menu",
                   "mobile-page",
                   "tab",
                   "viewcontainer",
@@ -25646,6 +25652,153 @@ class ABViewListCore extends _platform_mobile_ABMobileView__WEBPACK_IMPORTED_MOD
    get wantsAdd() {
       // we do if we have a setting for linkPageAdd
       return this.settings.linkPageAdd != "";
+   }
+}
+
+
+/***/ },
+
+/***/ 77246
+/*!***************************************************************!*\
+  !*** ./src/js/AppBuilder/core/mobile/ABMobileViewMenuCore.js ***!
+  \***************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewMenuCore)
+/* harmony export */ });
+/* harmony import */ var _platform_mobile_ABMobileView__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../platform/mobile/ABMobileView */ 99618);
+
+
+const ABViewMenuPropertyComponentDefaults = {
+   orientation: "x", // {string} "x" buttons in a row, "y" buttons stacked
+   buttons: [],
+   // {array} the buttons to show, in order:
+   // {
+   //    id: {string} unique id for this button (used in data-cy),
+   //    label: {string} button text,
+   //    icon: {string} framework7 icon name, e.g. "pencil" (optional),
+   //    color: {string} framework7 color name: "", "green", "orange", ...,
+   //    action: {string} "back" | "page",
+   //    pageID: {string} the ABMobilePage.id to open when action == "page",
+   //    useRule: {bool} only enable this button when the rule below passes,
+   // }
+   dataviewID: null,
+   // {string} optional ABDataCollection.id. The rule reads its cursor.
+   ruleField: "",
+   // {string} ABField.id on the datacollection's object
+   ruleValues: [],
+   // {array} buttons with .useRule are enabled only when the cursor's
+   // ruleField value is one of these.
+};
+
+const ABViewDefaults = {
+   key: "mobile-menu", // {string} unique key for this view
+   icon: "th-large", // {string} fa-[icon] reference for this view
+   labelKey: "Menu", // {string} the multilingual label key for the class label
+};
+
+class ABMobileViewMenuCore extends _platform_mobile_ABMobileView__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   constructor(values, application, parent, defaultValues) {
+      super(values, application, parent, defaultValues || ABViewDefaults);
+   }
+
+   static common() {
+      return ABViewDefaults;
+   }
+
+   static defaultValues() {
+      return ABViewMenuPropertyComponentDefaults;
+   }
+
+   /**
+    * @method componentList
+    * return the list of components available on this view to display in the editor.
+    */
+   componentList() {
+      return [];
+   }
+
+   fromValues(values) {
+      super.fromValues(values);
+
+      const D = ABViewMenuPropertyComponentDefaults;
+      this.settings.orientation = this.settings.orientation || D.orientation;
+      if (!Array.isArray(this.settings.buttons)) this.settings.buttons = [];
+      if (!Array.isArray(this.settings.ruleValues)) {
+         // the designer can hand us "a,b,c"
+         this.settings.ruleValues = (this.settings.ruleValues || "")
+            .split(",")
+            .map((v) => v.trim())
+            .filter((v) => v);
+      }
+
+      // we are not allowed to have sub views:
+      this._views = [];
+   }
+
+   toObj() {
+      const obj = super.toObj();
+      obj.viewIDs = [];
+      return obj;
+   }
+
+   /**
+    * @method buttons()
+    * return the button definitions, with defaults filled in.
+    * @return {array}
+    */
+   buttons() {
+      return (this.settings.buttons || []).map((b, i) => {
+         return {
+            id: b.id || `${i}`,
+            label: b.label || "",
+            icon: b.icon || "",
+            color: b.color || "",
+            action: b.action == "page" ? "page" : "back",
+            pageID: b.pageID || "",
+            useRule: !!b.useRule,
+         };
+      });
+   }
+
+   /**
+    * @method ruleField()
+    * return the ABField the rule checks, or null when there is no rule.
+    * @return {ABField|null}
+    */
+   ruleField() {
+      if (!this.settings.ruleField || !this.settings.dataviewID) return null;
+      const object = this.datacollection?.datasource;
+      return object?.fieldByID(this.settings.ruleField) || null;
+   }
+
+   /**
+    * @method rulePasses()
+    * check the rule against a record.
+    * Matches the stored value, or the formatted value (so a list field
+    * works with either the option id or the option text).
+    * @param {obj} record
+    * @return {bool}
+    */
+   rulePasses(record) {
+      const field = this.ruleField();
+      if (!field) return true;
+      if (!record) return false;
+
+      const allowed = (this.settings.ruleValues || []).map((v) => `${v}`);
+      const raw = record[field.columnName];
+      let formatted = raw;
+      try {
+         formatted = field.format(record);
+      } catch {
+         // some fields can't format a partial record; use the raw value
+      }
+      return [raw, formatted]
+         .filter((v) => v !== undefined && v !== null)
+         .some((v) => allowed.indexOf(`${v}`) > -1);
    }
 }
 
@@ -48082,7 +48235,8 @@ class ABMobileViewList extends _core_mobile_ABMobileViewListCore_js__WEBPACK_IMP
 
    itemSelected(item) {
       // prevent random clicks when processing a swipeout
-      if (this.isSwipeout[item.uuid]) return;
+      // (.isSwipeout is set in init(), which can run after the rows show)
+      if (this.isSwipeout?.[item.uuid]) return;
 
       // Make sure our DC registers which item was just selected.
       const dc = this.datacollection;
@@ -48261,6 +48415,108 @@ class ABMobileViewList extends _core_mobile_ABMobileViewListCore_js__WEBPACK_IMP
             </div>
             ${this.hasMore($h)}
          </div>`;
+   }
+}
+
+
+/***/ },
+
+/***/ 13049
+/*!***************************************************************!*\
+  !*** ./src/js/AppBuilder/platform/mobile/ABMobileViewMenu.js ***!
+  \***************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewMenu)
+/* harmony export */ });
+/* harmony import */ var _core_mobile_ABMobileViewMenuCore_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../core/mobile/ABMobileViewMenuCore.js */ 77246);
+/**
+ * ABMobileViewMenu
+ * A bar of buttons: go Back, or open another Page.
+ * A button can be disabled by a simple rule on a datacollection's cursor
+ * (e.g. only allow "Edit" while Status is Draft).
+ */
+
+
+
+class ABMobileViewMenu extends _core_mobile_ABMobileViewMenuCore_js__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   async init() {
+      // nothing to load: the page loads our datacollection (if any)
+   }
+
+   cursor() {
+      if (!this.settings.dataviewID) return null;
+      try {
+         return this.datacollection?.getCursor() || null;
+      } catch {
+         return null;
+      }
+   }
+
+   isDisabled(button) {
+      if (!button.useRule) return false;
+      return !this.rulePasses(this.cursor());
+   }
+
+   buttonClick(button) {
+      if (this.isDisabled(button)) return;
+
+      if (button.action == "page") {
+         const page = this.application.pageByID(button.pageID);
+         page?.show(true);
+         return;
+      }
+
+      this.AB.$f7.view.main.router.back();
+   }
+
+   cyTag(button) {
+      return `mobile-menu_button_${this.id}_${button.id}`;
+   }
+
+   buttonHTML($h, button) {
+      const classes = ["button", "button-large", "button-fill"];
+      if (button.color) classes.push(`color-${button.color}`);
+      if (this.isDisabled(button)) classes.push("disabled");
+
+      let icon = "";
+      if (button.icon) {
+         icon = $h`<i class="icon f7-icons">${button.icon}</i> `;
+      } else if (button.action == "back") {
+         icon = $h`<i class="icon icon-back"></i> `;
+      }
+
+      return $h`
+<a
+   href="#"
+   class=${classes.join(" ")}
+   data-cy=${this.cyTag(button)}
+   onClick=${() => this.buttonClick(button)}
+>${icon}${button.label}</a>`;
+   }
+
+   html($h) {
+      const buttons = this.buttons();
+      if (buttons.length == 0) {
+         return () => $h`<span></span>`;
+      }
+
+      if (this.settings.orientation == "y") {
+         return () => $h`
+<div class="block ab-mobile-menu" data-cy=${`mobile-menu_${this.id}`}>
+   ${buttons.map((b) => $h`<p class="segmented">${this.buttonHTML($h, b)}</p>`)}
+</div>`;
+      }
+
+      return () => $h`
+<div class="block ab-mobile-menu" data-cy=${`mobile-menu_${this.id}`}>
+   <div class="grid grid-gap" style=${`grid-template-columns: repeat(${buttons.length}, 1fr);`}>
+      ${buttons.map((b) => this.buttonHTML($h, b))}
+   </div>
+</div>`;
    }
 }
 
