@@ -1244,7 +1244,7 @@ __webpack_require__.r(__webpack_exports__);
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "view"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
-      class: "page bg-color-primary"
+      class: "page ab-sidebar"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "navbar"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
@@ -1256,13 +1256,12 @@ __webpack_require__.r(__webpack_exports__);
     }, Application?.label ?? L("PWA")))), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "page-content"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
-      class: "block text-align-center no-margin-bottom"
+      class: "block text-align-center ab-sidebar-logo"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("img", {
-      src: "assets/mobile/images/digiServe_logo.png",
-      width: "70%",
-      class: "sidebar_logo"
-    }), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("p", null)), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
-      class: "list list-outline list-strong list-dividers list-translucent"
+      src: "/assets/mobile/images/digiServe_logo.png",
+      alt: ""
+    })), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
+      class: "list list-dividers ab-sidebar-menu"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("ul", null, pagesMenu.map(p => {
       return (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("li", null, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("a", {
         href: `/${p.route}`,
@@ -1271,7 +1270,7 @@ __webpack_require__.r(__webpack_exports__);
         class: "item-media"
       }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("i", {
         class: "material-icons"
-      }, p.label)), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
+      }, "description")), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
         class: "item-inner"
       }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
         class: "item-title"
@@ -1284,19 +1283,15 @@ __webpack_require__.r(__webpack_exports__);
       class: "item-media"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("i", {
       class: "material-icons"
-    }, L("logout"))), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
+    }, "logout")), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "item-inner"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "item-title"
     }, L("Log out"))))))), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
-      class: "block text-align-center",
-      style: "position: absolute; width: 100%; margin-bottom: 15px; bottom: 0px;"
-    }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("p", null, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("img", {
-      src: "assets/mobile/images/digiServe_logo.png",
-      width: "30%"
-    }), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("br", null), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("span", {
+      class: "block text-align-center ab-sidebar-footer"
+    }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("span", {
       class: "version"
-    }, "v", versionNumber))))))), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
+    }, "v", versionNumber)))))), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "view view-main view-init safe-areas",
       "data-url": defaultPath
     }), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
@@ -1311,7 +1306,7 @@ __webpack_require__.r(__webpack_exports__);
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("div", {
       class: "block text-align-center no-margin-bottom"
     }, (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("img", {
-      src: "assets/mobile/images/digiServe_logo.png",
+      src: "/assets/mobile/images/digiServe_logo.png",
       width: "60%",
       class: "sidebar_logo"
     })), (0,framework7__WEBPACK_IMPORTED_MODULE_0__["default"])("form", {
@@ -2070,7 +2065,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, "/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n  color: inherit;\n}\n.version {\n  font-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n  font-size: 10px;\n}\n.list-translucent {\n  background-color: rgba(var(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)), var(--f7-bars-translucent-opacity)) !important;\n  -webkit-backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n  backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n  background-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n  border: 0;\n  -webkit-text-fill-color: #f0582b;\n  -webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n  -webkit-transition: background-color 5000s ease-in-out 0s;\n  transition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n  position: relative;\n  height: 100vh;\n}\n.vertical-center {\n  margin: 0;\n  position: absolute;\n  top: 50%;\n  -ms-transform: translateY(-50%);\n  transform: translateY(-50%);\n}\n/*ABMobileViewFormFile File Upload*/\n.fileUpload {\n  position: relative;\n  overflow: hidden;\n}\n.fileUpload input.upload {\n  position: absolute;\n  top: 0;\n  right: 0;\n  margin: 0;\n  padding: 0;\n  font-size: 20px;\n  cursor: pointer;\n  opacity: 0;\n  filter: alpha(opacity=0);\n}\n.ico_upload {\n  padding-left: 8px;\n  font-size: 25px;\n}\n/*# sourceMappingURL=app.css.map */", "",{"version":3,"sources":["webpack://./src/css/app.less","webpack://./app.less"],"names":[],"mappings":"AAAA,gCAAgC;AAChC,UAAU;ACCV;;EAEC,cAAA;ADCD;ACCA;EACC;wBAAA;EAEA,eAAA;ADCD;ACCA;EACC,iIAAA;EAIA,wFAAA;EAEA,gFAAA;ADHD;ACKA;EACC,wCAAA;ADHD;AACA,wCAAwC;ACKxC;;;;;;;;;;;;;EAaC,SAAA;EACA,gCAAA;EACA,gDAAA;EACA,yDAAA;EACA,iDAAA;ADHD;ACKA;EACC,kBAAA;EACA,aAAA;ADHD;ACKA;EACC,SAAA;EACA,kBAAA;EACA,QAAA;EACA,+BAAA;EACA,2BAAA;ADHD;AACA,mCAAmC;ACOnC;EAEI,kBAAA;EACA,gBAAA;ADNJ;ACSA;EAEI,kBAAA;EACA,MAAA;EACA,QAAA;EACA,SAAA;EACA,UAAA;EACA,eAAA;EACA,eAAA;EACA,UAAA;EACA,wBAAA;ADRJ;ACWA;EAEE,iBAAA;EAAmB,eAAA;ADTrB;AACA,kCAAkC","sourcesContent":["/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n  color: inherit;\n}\n.version {\n  font-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n  font-size: 10px;\n}\n.list-translucent {\n  background-color: rgba(var(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)), var(--f7-bars-translucent-opacity)) !important;\n  -webkit-backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n  backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n  background-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n  border: 0;\n  -webkit-text-fill-color: #f0582b;\n  -webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n  -webkit-transition: background-color 5000s ease-in-out 0s;\n  transition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n  position: relative;\n  height: 100vh;\n}\n.vertical-center {\n  margin: 0;\n  position: absolute;\n  top: 50%;\n  -ms-transform: translateY(-50%);\n  transform: translateY(-50%);\n}\n/*ABMobileViewFormFile File Upload*/\n.fileUpload {\n  position: relative;\n  overflow: hidden;\n}\n.fileUpload input.upload {\n  position: absolute;\n  top: 0;\n  right: 0;\n  margin: 0;\n  padding: 0;\n  font-size: 20px;\n  cursor: pointer;\n  opacity: 0;\n  filter: alpha(opacity=0);\n}\n.ico_upload {\n  padding-left: 8px;\n  font-size: 25px;\n}\n/*# sourceMappingURL=app.css.map */","/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n\tcolor: inherit;\n}\n.version {\n\tfont-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n\tfont-size: 10px;\n}\n.list-translucent {\n\tbackground-color: rgba(\n\t\tvar(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)),\n\t\tvar(--f7-bars-translucent-opacity)\n\t) !important;\n\t-webkit-backdrop-filter: saturate(180%)\n\t\tblur(var(--f7-bars-translucent-blur)) !important;\n\tbackdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n\tbackground-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n\tborder: 0;\n\t-webkit-text-fill-color: #f0582b;\n\t-webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n\t-webkit-transition: background-color 5000s ease-in-out 0s;\n\ttransition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n\tposition: relative;\n\theight: 100vh;\n}\n.vertical-center {\n\tmargin: 0;\n\tposition: absolute;\n\ttop: 50%;\n\t-ms-transform: translateY(-50%);\n\ttransform: translateY(-50%);\n}\n\n\n /*ABMobileViewFormFile File Upload*/\n.fileUpload \n{\n    position: relative;\n    overflow: hidden;           \n}\n\n.fileUpload input.upload \n{\n    position: absolute;\n    top: 0;\n    right: 0;\n    margin: 0;\n    padding: 0;\n    font-size: 20px;\n    cursor: pointer;\n    opacity: 0;\n    filter: alpha(opacity=0);\n}\n\n.ico_upload\n{\n  padding-left: 8px; font-size:25px\n}"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.id, "/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n  color: inherit;\n}\n.version {\n  font-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n  font-size: 10px;\n}\n.list-translucent {\n  background-color: rgba(var(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)), var(--f7-bars-translucent-opacity)) !important;\n  -webkit-backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n  backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n  background-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n  border: 0;\n  -webkit-text-fill-color: #f0582b;\n  -webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n  -webkit-transition: background-color 5000s ease-in-out 0s;\n  transition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n  position: relative;\n  height: 100vh;\n}\n.vertical-center {\n  margin: 0;\n  position: absolute;\n  top: 50%;\n  -ms-transform: translateY(-50%);\n  transform: translateY(-50%);\n}\n/*ABMobileViewFormFile File Upload*/\n.fileUpload {\n  position: relative;\n  overflow: hidden;\n}\n.fileUpload input.upload {\n  position: absolute;\n  top: 0;\n  right: 0;\n  margin: 0;\n  padding: 0;\n  font-size: 20px;\n  cursor: pointer;\n  opacity: 0;\n  filter: alpha(opacity=0);\n}\n.ico_upload {\n  padding-left: 8px;\n  font-size: 25px;\n}\n/* Left sidebar panel */\n.ab-sidebar {\n  --f7-page-bg-color: #14232e;\n  --f7-navbar-bg-color: #14232e;\n  --f7-list-bg-color: transparent;\n  --f7-list-item-border-color: rgba(255, 255, 255, 0.08);\n  --f7-list-chevron-icon-color: rgba(255, 255, 255, 0.3);\n  --f7-list-item-media-margin: 16px;\n}\n.ab-sidebar .navbar .title {\n  font-weight: 600;\n}\n.ab-sidebar-logo {\n  margin: 16px 0 8px;\n}\n.ab-sidebar-logo img {\n  max-width: 45%;\n  max-height: 64px;\n  object-fit: contain;\n}\n.ab-sidebar-menu {\n  margin-top: 8px;\n}\n.ab-sidebar-menu .item-media .material-icons {\n  font-size: 22px;\n  opacity: 0.7;\n}\n.ab-sidebar-menu .item-link.active-state .item-media .material-icons {\n  opacity: 1;\n}\n.ab-sidebar-footer {\n  position: absolute;\n  bottom: 0;\n  width: 100%;\n  margin: 0 0 calc(12px + var(--f7-safe-area-bottom, 0px));\n  opacity: 0.5;\n}\n/*# sourceMappingURL=app.css.map */", "",{"version":3,"sources":["webpack://./src/css/app.less","webpack://./app.less"],"names":[],"mappings":"AAAA,gCAAgC;AAChC,UAAU;ACCV;;EAEC,cAAA;ADCD;ACCA;EACC;wBAAA;EAEA,eAAA;ADCD;ACCA;EACC,iIAAA;EAIA,wFAAA;EAEA,gFAAA;ADHD;ACKA;EACC,wCAAA;ADHD;AACA,wCAAwC;ACKxC;;;;;;;;;;;;;EAaC,SAAA;EACA,gCAAA;EACA,gDAAA;EACA,yDAAA;EACA,iDAAA;ADHD;ACKA;EACC,kBAAA;EACA,aAAA;ADHD;ACKA;EACC,SAAA;EACA,kBAAA;EACA,QAAA;EACA,+BAAA;EACA,2BAAA;ADHD;AACA,mCAAmC;ACOnC;EAEI,kBAAA;EACA,gBAAA;ADNJ;ACSA;EAEI,kBAAA;EACA,MAAA;EACA,QAAA;EACA,SAAA;EACA,UAAA;EACA,eAAA;EACA,eAAA;EACA,UAAA;EACA,wBAAA;ADRJ;ACWA;EAEE,iBAAA;EAAmB,eAAA;ADTrB;AACA,uBAAuB;ACWvB;EACC,2BAAA;EACA,6BAAA;EACA,+BAAA;EACA,sDAAA;EACA,sDAAA;EACA,iCAAA;ADTD;ACWA;EACC,gBAAA;ADTD;ACWA;EACC,kBAAA;ADTD;ACWA;EACC,cAAA;EACA,gBAAA;EACA,mBAAA;ADTD;ACWA;EACC,eAAA;ADTD;ACWA;EACC,eAAA;EACA,YAAA;ADTD;ACWA;EACC,UAAA;ADTD;ACWA;EACC,kBAAA;EACA,SAAA;EACA,WAAA;EACA,wDAAA;EACA,YAAA;ADTD;AACA,kCAAkC","sourcesContent":["/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n  color: inherit;\n}\n.version {\n  font-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n  font-size: 10px;\n}\n.list-translucent {\n  background-color: rgba(var(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)), var(--f7-bars-translucent-opacity)) !important;\n  -webkit-backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n  backdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n  background-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n  border: 0;\n  -webkit-text-fill-color: #f0582b;\n  -webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n  -webkit-transition: background-color 5000s ease-in-out 0s;\n  transition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n  position: relative;\n  height: 100vh;\n}\n.vertical-center {\n  margin: 0;\n  position: absolute;\n  top: 50%;\n  -ms-transform: translateY(-50%);\n  transform: translateY(-50%);\n}\n/*ABMobileViewFormFile File Upload*/\n.fileUpload {\n  position: relative;\n  overflow: hidden;\n}\n.fileUpload input.upload {\n  position: absolute;\n  top: 0;\n  right: 0;\n  margin: 0;\n  padding: 0;\n  font-size: 20px;\n  cursor: pointer;\n  opacity: 0;\n  filter: alpha(opacity=0);\n}\n.ico_upload {\n  padding-left: 8px;\n  font-size: 25px;\n}\n/* Left sidebar panel */\n.ab-sidebar {\n  --f7-page-bg-color: #14232e;\n  --f7-navbar-bg-color: #14232e;\n  --f7-list-bg-color: transparent;\n  --f7-list-item-border-color: rgba(255, 255, 255, 0.08);\n  --f7-list-chevron-icon-color: rgba(255, 255, 255, 0.3);\n  --f7-list-item-media-margin: 16px;\n}\n.ab-sidebar .navbar .title {\n  font-weight: 600;\n}\n.ab-sidebar-logo {\n  margin: 16px 0 8px;\n}\n.ab-sidebar-logo img {\n  max-width: 45%;\n  max-height: 64px;\n  object-fit: contain;\n}\n.ab-sidebar-menu {\n  margin-top: 8px;\n}\n.ab-sidebar-menu .item-media .material-icons {\n  font-size: 22px;\n  opacity: 0.7;\n}\n.ab-sidebar-menu .item-link.active-state .item-media .material-icons {\n  opacity: 1;\n}\n.ab-sidebar-footer {\n  position: absolute;\n  bottom: 0;\n  width: 100%;\n  margin: 0 0 calc(12px + var(--f7-safe-area-bottom, 0px));\n  opacity: 0.5;\n}\n/*# sourceMappingURL=app.css.map */","/* Your app custom styles here */\n/* login */\n.md .item-input-focused .item-label,\n.md .item-input-focused .item-floating-label {\n\tcolor: inherit;\n}\n.version {\n\tfont-family: roboto mono, source code pro, Menlo, Monaco, Consolas,\n\t\tcourier new, monospace;\n\tfont-size: 10px;\n}\n.list-translucent {\n\tbackground-color: rgba(\n\t\tvar(--f7-navbar-bg-color-rgb, var(--f7-bars-bg-color-rgb)),\n\t\tvar(--f7-bars-translucent-opacity)\n\t) !important;\n\t-webkit-backdrop-filter: saturate(180%)\n\t\tblur(var(--f7-bars-translucent-blur)) !important;\n\tbackdrop-filter: saturate(180%) blur(var(--f7-bars-translucent-blur)) !important;\n}\n.list-translucent ul {\n\tbackground-color: transparent !important;\n}\n/* Change Autocomplete styles in Chrome*/\ninput:autofill,\ninput:-webkit-autofill-strong-password,\ninput:-webkit-autofill-strong-password-viewable,\ninput:-webkit-autofill-and-obscured,\ninput:-webkit-autofill,\ninput:-webkit-autofill:hover,\ninput:-webkit-autofill:focus,\ntextarea:-webkit-autofill,\ntextarea:-webkit-autofill:hover,\ntextarea:-webkit-autofill:focus,\nselect:-webkit-autofill,\nselect:-webkit-autofill:hover,\nselect:-webkit-autofill:focus {\n\tborder: 0;\n\t-webkit-text-fill-color: #f0582b;\n\t-webkit-box-shadow: 0 0 0px 1000px #366889 inset;\n\t-webkit-transition: background-color 5000s ease-in-out 0s;\n\ttransition: background-color 5000s ease-in-out 0s;\n}\n.vertical-container {\n\tposition: relative;\n\theight: 100vh;\n}\n.vertical-center {\n\tmargin: 0;\n\tposition: absolute;\n\ttop: 50%;\n\t-ms-transform: translateY(-50%);\n\ttransform: translateY(-50%);\n}\n\n\n /*ABMobileViewFormFile File Upload*/\n.fileUpload \n{\n    position: relative;\n    overflow: hidden;           \n}\n\n.fileUpload input.upload \n{\n    position: absolute;\n    top: 0;\n    right: 0;\n    margin: 0;\n    padding: 0;\n    font-size: 20px;\n    cursor: pointer;\n    opacity: 0;\n    filter: alpha(opacity=0);\n}\n\n.ico_upload\n{\n  padding-left: 8px; font-size:25px\n}\n/* Left sidebar panel */\n.ab-sidebar {\n\t--f7-page-bg-color: #14232e;\n\t--f7-navbar-bg-color: #14232e;\n\t--f7-list-bg-color: transparent;\n\t--f7-list-item-border-color: rgba(255, 255, 255, 0.08);\n\t--f7-list-chevron-icon-color: rgba(255, 255, 255, 0.3);\n\t--f7-list-item-media-margin: 16px;\n}\n.ab-sidebar .navbar .title {\n\tfont-weight: 600;\n}\n.ab-sidebar-logo {\n\tmargin: 16px 0 8px;\n}\n.ab-sidebar-logo img {\n\tmax-width: 45%;\n\tmax-height: 64px;\n\tobject-fit: contain;\n}\n.ab-sidebar-menu {\n\tmargin-top: 8px;\n}\n.ab-sidebar-menu .item-media .material-icons {\n\tfont-size: 22px;\n\topacity: 0.7;\n}\n.ab-sidebar-menu .item-link.active-state .item-media .material-icons {\n\topacity: 1;\n}\n.ab-sidebar-footer {\n\tposition: absolute;\n\tbottom: 0;\n\twidth: 100%;\n\tmargin: 0 0 calc(12px + var(--f7-safe-area-bottom, 0px));\n\topacity: 0.5;\n}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -14726,6 +14721,7 @@ var Views = {};
    __webpack_require__(/*! ../platform/mobile/ABMobileViewLabel */ 12826),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewGrid */ 94182),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewMenu */ 13049),
+   __webpack_require__(/*! ../platform/mobile/ABMobileViewDetail */ 26359),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewList */ 78614),
    __webpack_require__(/*! ../platform/mobile/ABMobileViewTimeline */ 7197),
 ].forEach((v) => {
@@ -23304,12 +23300,25 @@ class ABMobileViewCore extends _platform_ABMLClass__WEBPACK_IMPORTED_MODULE_0__[
       }
 
       // default value for our label
-      if (this.label == "?label?") {
-         if (this.parent) {
-            this.label =
-               this.parent.label +
-               "." +
-               (this.field?.()?.columnName ?? this.defaults.key);
+      // Older saves stored the generated "<parent label>.<columnName>" label,
+      // so treat a label with that prefix like "no label" too.
+      const parentLabel = this.parent?.label;
+      const looksGenerated =
+         this.label == "?label?" ||
+         (typeof parentLabel == "string" &&
+            typeof this.label == "string" &&
+            this.label.startsWith(`${parentLabel}.`));
+      if (looksGenerated && this.parent) {
+         const field = this.field?.();
+         const generated = `${parentLabel}.${
+            field?.columnName ?? this.defaults.key
+         }`;
+         if (this.label == "?label?" || this.label == generated) {
+            // Form items show their label next to the input, so use the
+            // field's own label rather than the generated one.
+            const form = this.parentFormComponent();
+            const isFormItem = form != null && form !== this;
+            this.label = (isFormItem && field?.label) || generated;
          }
       }
 
@@ -24157,6 +24166,112 @@ class ABViewCustomCore extends _platform_mobile_ABMobileView__WEBPACK_IMPORTED_M
    get wantsAdd() {
       // we do if we have a setting for linkPageAdd
       return this.settings.wantsAdd ?? false;
+   }
+}
+
+
+/***/ },
+
+/***/ 53112
+/*!*****************************************************************!*\
+  !*** ./src/js/AppBuilder/core/mobile/ABMobileViewDetailCore.js ***!
+  \*****************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewDetailCore)
+/* harmony export */ });
+/* harmony import */ var _platform_mobile_ABMobileView__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../platform/mobile/ABMobileView */ 99618);
+
+
+const ABViewDetailPropertyComponentDefaults = {
+   dataviewID: null,
+   // {string} ABDataCollection.id. We show its cursor record.
+   fields: [],
+   // {array} the fields to show, in order:
+   // {
+   //    fieldID: {string} ABField.id on the datacollection's object,
+   //    style: {string} "normal" | "title" | "total",
+   //       normal: label on the left, value on the right
+   //       title:  the value as a large heading (no label)
+   //       total:  a colored bar with the label and value
+   // }
+   showLabel: 1,
+   // {bool} show the field labels for "normal" rows
+   emptyText: "",
+   // {string} text to show when there is no cursor record
+};
+
+const STYLES = ["normal", "title", "total"];
+
+const ABViewDefaults = {
+   key: "mobile-detail", // {string} unique key for this view
+   icon: "file-text-o", // {string} fa-[icon] reference for this view
+   labelKey: "Detail", // {string} the multilingual label key for the class label
+};
+
+class ABMobileViewDetailCore extends _platform_mobile_ABMobileView__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   constructor(values, application, parent, defaultValues) {
+      super(values, application, parent, defaultValues || ABViewDefaults);
+   }
+
+   static common() {
+      return ABViewDefaults;
+   }
+
+   static defaultValues() {
+      return ABViewDetailPropertyComponentDefaults;
+   }
+
+   /**
+    * @method componentList
+    * return the list of components available on this view to display in the editor.
+    */
+   componentList() {
+      return [];
+   }
+
+   fromValues(values) {
+      super.fromValues(values);
+
+      const D = ABViewDetailPropertyComponentDefaults;
+      if (!Array.isArray(this.settings.fields)) this.settings.fields = [];
+      if (this.settings.showLabel === undefined) {
+         this.settings.showLabel = D.showLabel;
+      }
+      this.settings.showLabel = parseInt(this.settings.showLabel) ? 1 : 0;
+      this.settings.emptyText = this.settings.emptyText || D.emptyText;
+
+      // we are not allowed to have sub views:
+      this._views = [];
+   }
+
+   toObj() {
+      const obj = super.toObj();
+      obj.viewIDs = [];
+      return obj;
+   }
+
+   /**
+    * @method detailFields()
+    * return the fields to show, in order, with their style.
+    * Unknown field ids are skipped.
+    * @return {array} [{ field: {ABField}, style: {string} }]
+    */
+   detailFields() {
+      const object = this.datacollection?.datasource;
+      if (!object) return [];
+
+      return (this.settings.fields || [])
+         .map((f) => {
+            const field = object.fieldByID(f.fieldID);
+            if (!field) return null;
+            const style = STYLES.indexOf(f.style) > -1 ? f.style : "normal";
+            return { field, style };
+         })
+         .filter((f) => f);
    }
 }
 
@@ -45972,6 +46087,200 @@ class ABMobileViewCustom extends _core_mobile_ABMobileViewCustomCore_js__WEBPACK
       if (this._html) {
          return () => $h`${this._html(this.AB, $h, this.$DC)}`;
       }
+   }
+}
+
+
+/***/ },
+
+/***/ 26359
+/*!*****************************************************************!*\
+  !*** ./src/js/AppBuilder/platform/mobile/ABMobileViewDetail.js ***!
+  \*****************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewDetail)
+/* harmony export */ });
+/* harmony import */ var _core_mobile_ABMobileViewDetailCore_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../core/mobile/ABMobileViewDetailCore.js */ 53112);
+/**
+ * ABMobileViewDetail
+ * Show fields of a datacollection's cursor record.
+ * Each field is shown as a "normal" row (label + value), a "title"
+ * (large heading) or a "total" (colored bar with label + value).
+ */
+
+
+
+class ABMobileViewDetail extends _core_mobile_ABMobileViewDetailCore_js__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   async init() {
+      const dc = this.datacollection;
+      if (!dc) return;
+
+      // The Page only redraws when the DC's store state changes, and a
+      // cursor change doesn't touch it. Nudge the store so we redraw.
+      // (same trick as ABMobileViewList / Grid)
+      this._onCursor = () => {
+         const allVals = dc.$state[dc.id];
+         dc.$state[dc.id] = allVals;
+      };
+      dc.on("changeCursor", this._onCursor);
+   }
+
+   destroy() {
+      if (this._onCursor) {
+         this.datacollection?.removeListener("changeCursor", this._onCursor);
+         this._onCursor = null;
+      }
+      super.destroy?.();
+   }
+
+   cursor() {
+      try {
+         return this.datacollection?.getCursor() || null;
+      } catch {
+         return null;
+      }
+   }
+
+   cyTag(part, field) {
+      return `mobile-detail_${part}_${this.id}_${field.id}`;
+   }
+
+   value($h, field, record) {
+      if (field.key == "image") {
+         const id = record[field.columnName];
+         if (!id) return "";
+         const url = field.urlImage ? field.urlImage(id) : `/file/${id}`;
+         return $h`<img class="ab-mobile-detail-image" src=${url} />`;
+      }
+
+      try {
+         return field.format(record);
+      } catch {
+         return record[field.columnName] ?? "";
+      }
+   }
+
+   titleHTML($h, field, record) {
+      return $h`
+<div class="block-title block-title-large" data-cy=${this.cyTag(
+         "value",
+         field,
+      )}>
+   ${this.value($h, field, record)}
+</div>`;
+   }
+
+   totalHTML($h, field, record) {
+      return $h`
+<div class="block">
+   <div class="ab-mobile-detail-total">
+      <span>${field.label}</span>
+      <strong data-cy=${this.cyTag("value", field)}>${this.value(
+         $h,
+         field,
+         record,
+      )}</strong>
+   </div>
+</div>`;
+   }
+
+   rowsHTML($h, rows, record) {
+      return $h`
+<div class="list inset">
+   <ul>
+      ${rows.map(
+         ({ field }) => $h`
+      <li class="item-content">
+         <div class="item-inner">
+            ${
+               this.settings.showLabel
+                  ? $h`<div class="item-title">${field.label}</div>`
+                  : ""
+            }
+            <div class="item-after" data-cy=${this.cyTag("value", field)}>
+               ${this.value($h, field, record)}
+            </div>
+         </div>
+      </li>`,
+      )}
+   </ul>
+</div>`;
+   }
+
+   style($h) {
+      return $h`
+<style>
+   .ab-mobile-detail-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--f7-color-green);
+      color: #fff;
+      font-size: 18px;
+   }
+   .ab-mobile-detail-image {
+      max-width: 100%;
+      max-height: 200px;
+   }
+</style>`;
+   }
+
+   html($h) {
+      return () => {
+         const fields = this.detailFields();
+         const wrap = (body) => $h`
+<div class="ab-mobile-detail" data-cy=${`mobile-detail_${this.id}`}>
+   ${this.style($h)}
+   ${body}
+</div>`;
+
+         if (!this.datacollection || fields.length == 0) {
+            return wrap(
+               $h`<div class="block">${this.AB.Label()(
+                  "No fields to show.",
+               )}</div>`,
+            );
+         }
+
+         const record = this.cursor();
+         if (!record) {
+            return wrap(
+               $h`<div class="block" data-cy=${`mobile-detail_empty_${this.id}`}>${
+                  this.settings.emptyText
+               }</div>`,
+            );
+         }
+
+         // keep the picked order; group back to back "normal" rows into
+         // one inset list
+         const parts = [];
+         let rows = [];
+         const flush = () => {
+            if (rows.length) parts.push(this.rowsHTML($h, rows, record));
+            rows = [];
+         };
+         fields.forEach((f) => {
+            if (f.style == "normal") {
+               rows.push(f);
+               return;
+            }
+            flush();
+            parts.push(
+               f.style == "title"
+                  ? this.titleHTML($h, f.field, record)
+                  : this.totalHTML($h, f.field, record),
+            );
+         });
+         flush();
+
+         return wrap(parts);
+      };
    }
 }
 
