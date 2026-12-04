@@ -58,6 +58,9 @@ jobs:
   call-run-cy-test:
     name: Test
     needs: call-update-files
+    # Nothing changed (version already on this branch): no update branch exists, so skip
+    # the rest instead of failing on a missing ref.
+    if: ${{ needs.call-update-files.outputs.changed == 'true' }}
     uses: CruGlobal-AI/ab-workflows/.github/workflows/cypress-e2e-tests.yml@main
     with:
       ref: ${{ needs.call-update-files.outputs.branch }}
@@ -115,7 +118,7 @@ jobs:
   call-open-pr-major:
     name: Major Change
     needs: [ call-update-files ]
-    if: ${{ inputs.type == 'major' }}
+    if: ${{ inputs.type == 'major' && needs.call-update-files.outputs.changed == 'true' }}
     uses: CruGlobal-AI/ab-workflows/.github/workflows/open-pr.yml@main
     with: 
       branch: ${{ needs.call-update-files.outputs.branch }}
