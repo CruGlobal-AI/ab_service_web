@@ -84,7 +84,23 @@ jobs:
           repository: ${{ github.repository_owner }}/${{ inputs.repository }}
           path: ${{ inputs.path }}
 
-      - run: npm i
+      # Cache ~/.npm keyed on the repo's lockfile (or package.json when there is
+      # none). Not setup-node's cache, since that fails when the lockfile is missing.
+      - name: Cache npm downloads
+        uses: actions/cache@v6
+        with:
+          path: ~/.npm
+          key: npm-${{ runner.os }}-${{ inputs.repository }}-${{ hashFiles(format('{0}/package-lock.json', inputs.path), format('{0}/package.json', inputs.path)) }}
+          restore-keys: npm-${{ runner.os }}-${{ inputs.repository }}-
+
+      # `npm ci` needs a lockfile. Fall back to `npm i` for a repo without one.
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm i
+          fi
         working-directory: ./${{ inputs.path }}
 
       - run: npm run build:${{ inputs.webpack }}
