@@ -10,7 +10,7 @@
 ## $ docker push digiserve/ab-web:master
 ##
 
-FROM nginx
+FROM nginx:stable-alpine
 
 COPY . /app
 
