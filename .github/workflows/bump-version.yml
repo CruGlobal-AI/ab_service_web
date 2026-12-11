@@ -45,9 +45,6 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
 
-      - name: Install semver
-        run: npm i semver -g
-
       - name: Get Current Version
         id: current_version
         run: |
@@ -89,8 +86,8 @@ jobs:
         run: |
           CURRENT=$(cat version)
           if [ -z $PRE ];
-            then NEW=$(semver -i $TYPE $CURRENT);
-            else NEW=$(semver $CURRENT -i pre$TYPE --preid $PRE -n false);
+            then NEW=$(npx -y semver@7 -i $TYPE $CURRENT);
+            else NEW=$(npx -y semver@7 $CURRENT -i pre$TYPE --preid $PRE -n false);
           fi;
           echo "version=$NEW" >> $GITHUB_OUTPUT
 
