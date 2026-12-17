@@ -126473,6 +126473,24 @@ __webpack_require__.dn(__WEBPACK_DEFAULT_EXPORT__);
 
 
 
+/**
+ * appSlug
+ * Turn an App's .name into the slug used in the Mobile PWA URL:
+ *    /{tenant}/mobile/{slug}   ex: "kitchen_pwa" -> "kitchen-pwa"
+ * NOTE: copy of ab_service_definition_manager utils/appSlug.js, which the
+ * server uses to find the App. Keep them the same.
+ * @param {string} name
+ * @return {string}
+ */
+function appSlug(name) {
+   return String(name || "")
+      .normalize("NFKD")
+      .replace(/[̀-ͯ]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+}
+
 /* harmony default export */ function __WEBPACK_DEFAULT_EXPORT__(AB) {
    const UIClass = (0,_ui_class__WEBPACK_IMPORTED_MODULE_0__["default"])(AB);
    const L = UIClass.L();
@@ -126635,10 +126653,11 @@ __webpack_require__.dn(__WEBPACK_DEFAULT_EXPORT__);
 
          let origin = document.location.origin;
          let tenantID = this.AB.Tenant.id();
-         let appID = this.currentPage.application.id;
-         let urlIFrame = `${origin}/mobile/app/${tenantID}/${appID}?route=${page.route}`;
+         let slug = appSlug(this.currentPage.application.name);
+         let urlApp = `${origin}/${tenantID}/mobile/${slug}`;
+         let urlIFrame = `${urlApp}?route=${page.route}`;
          if (page.menuType == "tab") {
-            urlIFrame = `${origin}/mobile/app/${tenantID}/${appID}?route=tabs/${page.route}`;
+            urlIFrame = `${urlApp}?route=tabs/${page.route}`;
          }
 
          $iframe.load(urlIFrame);
