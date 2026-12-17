@@ -9154,9 +9154,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _docxtemplater_image_module_v3_0_2_min_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_docxtemplater_image_module_v3_0_2_min_js__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _jszip_min_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./jszip.min.js */ 95258);
 /* harmony import */ var _jszip_min_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_jszip_min_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var jszip_utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! jszip-utils */ 80375);
+/* harmony import */ var jszip_utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! jszip-utils */ 47009);
 /* harmony import */ var jszip_utils__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(jszip_utils__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var image_size__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! image-size */ 57975);
+/* harmony import */ var image_size__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! image-size */ 45949);
 /* harmony import */ var image_size__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(image_size__WEBPACK_IMPORTED_MODULE_4__);
 
 
@@ -24145,4 +24145,4 @@ function FNAbviewtextComponent({
 /***/ }
 
 }]);
-//# sourceMappingURL=AppBuilder_platform_plugins_included_index_js.565f90b1917c77226ef0.js.map
+//# sourceMappingURL=AppBuilder_platform_plugins_included_index_js.4cf7543b5e45790a9b89.js.map
