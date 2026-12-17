@@ -7,284 +7,284 @@
 (module, __unused_webpack_exports, __webpack_require__) {
 
 var map = {
-	"./af": 19183,
-	"./af.js": 19183,
-	"./am-et": 1174,
-	"./am-et.js": 1174,
-	"./ar": 31035,
-	"./ar-dz": 47214,
-	"./ar-dz.js": 47214,
-	"./ar-kw": 40830,
-	"./ar-kw.js": 40830,
-	"./ar-ly": 68899,
-	"./ar-ly.js": 68899,
-	"./ar-ma": 77258,
-	"./ar-ma.js": 77258,
-	"./ar-ps": 19121,
-	"./ar-ps.js": 19121,
-	"./ar-sa": 64096,
-	"./ar-sa.js": 64096,
-	"./ar-tn": 97826,
-	"./ar-tn.js": 97826,
-	"./ar.js": 31035,
-	"./az": 20051,
-	"./az.js": 20051,
-	"./be": 23813,
-	"./be.js": 23813,
-	"./bg": 64323,
-	"./bg.js": 64323,
-	"./bm": 57837,
-	"./bm.js": 57837,
-	"./bn": 75780,
-	"./bn-bd": 25959,
-	"./bn-bd.js": 25959,
-	"./bn.js": 75780,
-	"./bo": 81451,
-	"./bo.js": 81451,
-	"./br": 76480,
-	"./br.js": 76480,
-	"./bs": 91607,
-	"./bs.js": 91607,
-	"./ca": 23232,
-	"./ca.js": 23232,
-	"./cs": 91034,
-	"./cs.js": 91034,
-	"./cv": 54213,
-	"./cv.js": 54213,
-	"./cy": 95800,
-	"./cy.js": 95800,
-	"./da": 40739,
-	"./da.js": 40739,
-	"./de": 66951,
-	"./de-at": 82181,
-	"./de-at.js": 82181,
-	"./de-ch": 61339,
-	"./de-ch.js": 61339,
-	"./de.js": 66951,
-	"./dv": 16938,
-	"./dv.js": 16938,
-	"./el": 59573,
-	"./el.js": 59573,
-	"./en-au": 62458,
-	"./en-au.js": 62458,
-	"./en-ca": 51816,
-	"./en-ca.js": 51816,
-	"./en-gb": 8069,
-	"./en-gb.js": 8069,
-	"./en-ie": 15586,
-	"./en-ie.js": 15586,
-	"./en-il": 60009,
-	"./en-il.js": 60009,
-	"./en-in": 51207,
-	"./en-in.js": 51207,
-	"./en-nz": 83724,
-	"./en-nz.js": 83724,
-	"./en-sg": 1953,
-	"./en-sg.js": 1953,
-	"./eo": 1292,
-	"./eo.js": 1292,
-	"./es": 66328,
-	"./es-do": 61452,
-	"./es-do.js": 61452,
-	"./es-mx": 94444,
-	"./es-mx.js": 94444,
-	"./es-us": 81285,
-	"./es-us.js": 81285,
-	"./es.js": 66328,
-	"./et": 7181,
-	"./et.js": 7181,
-	"./eu": 62830,
-	"./eu.js": 62830,
-	"./fa": 19565,
-	"./fa.js": 19565,
-	"./fi": 85541,
-	"./fi.js": 85541,
-	"./fil": 65661,
-	"./fil.js": 65661,
-	"./fo": 26087,
-	"./fo.js": 26087,
-	"./fr": 25396,
-	"./fr-ca": 96581,
-	"./fr-ca.js": 96581,
-	"./fr-ch": 81294,
-	"./fr-ch.js": 81294,
-	"./fr.js": 25396,
-	"./fy": 12533,
-	"./fy.js": 12533,
-	"./ga": 55796,
-	"./ga.js": 55796,
-	"./gd": 50847,
-	"./gd.js": 50847,
-	"./gl": 60439,
-	"./gl.js": 60439,
-	"./gom-deva": 46514,
-	"./gom-deva.js": 46514,
-	"./gom-latn": 66525,
-	"./gom-latn.js": 66525,
-	"./gu": 34232,
-	"./gu.js": 34232,
-	"./he": 50915,
-	"./he.js": 50915,
-	"./hi": 22095,
-	"./hi.js": 22095,
-	"./hr": 10762,
-	"./hr.js": 10762,
-	"./hu": 88275,
-	"./hu.js": 88275,
-	"./hy-am": 73094,
-	"./hy-am.js": 73094,
-	"./id": 27769,
-	"./id.js": 27769,
-	"./is": 99676,
-	"./is.js": 99676,
-	"./it": 74313,
-	"./it-ch": 25141,
-	"./it-ch.js": 25141,
-	"./it.js": 74313,
-	"./ja": 11985,
-	"./ja.js": 11985,
-	"./jv": 53908,
-	"./jv.js": 53908,
-	"./ka": 32808,
-	"./ka.js": 32808,
-	"./kk": 33930,
-	"./kk.js": 33930,
-	"./km": 71532,
-	"./km.js": 71532,
-	"./kn": 69461,
-	"./kn.js": 69461,
-	"./ko": 60502,
-	"./ko.js": 60502,
-	"./ku": 18660,
-	"./ku-kmr": 58035,
-	"./ku-kmr.js": 58035,
-	"./ku.js": 18660,
-	"./ky": 83088,
-	"./ky.js": 83088,
-	"./lb": 65742,
-	"./lb.js": 65742,
-	"./lo": 25417,
-	"./lo.js": 25417,
-	"./lt": 64968,
-	"./lt.js": 64968,
-	"./lv": 41202,
-	"./lv.js": 41202,
-	"./me": 34438,
-	"./me.js": 34438,
-	"./mi": 18498,
-	"./mi.js": 18498,
-	"./mk": 6744,
-	"./mk.js": 6744,
-	"./ml": 63949,
-	"./ml.js": 63949,
-	"./mn": 4459,
-	"./mn.js": 4459,
-	"./mr": 46679,
-	"./mr.js": 46679,
-	"./ms": 56960,
-	"./ms-my": 47483,
-	"./ms-my.js": 47483,
-	"./ms.js": 56960,
-	"./mt": 99989,
-	"./mt.js": 99989,
-	"./my": 64978,
-	"./my.js": 64978,
-	"./nb": 88460,
-	"./nb.js": 88460,
-	"./ne": 23993,
-	"./ne.js": 23993,
-	"./nl": 95378,
-	"./nl-be": 62678,
-	"./nl-be.js": 62678,
-	"./nl.js": 95378,
-	"./nn": 67560,
-	"./nn.js": 67560,
-	"./oc-lnc": 87060,
-	"./oc-lnc.js": 87060,
-	"./pa-in": 62187,
-	"./pa-in.js": 62187,
-	"./pl": 93532,
-	"./pl.js": 93532,
-	"./ps": 60641,
-	"./ps.js": 60641,
-	"./pt": 49396,
-	"./pt-br": 92485,
-	"./pt-br.js": 92485,
-	"./pt.js": 49396,
-	"./ro": 33179,
-	"./ro.js": 33179,
-	"./ru": 93797,
-	"./ru.js": 93797,
-	"./sd": 40675,
-	"./sd.js": 40675,
-	"./se": 59036,
-	"./se.js": 59036,
-	"./si": 59160,
-	"./si.js": 59160,
-	"./sk": 31266,
-	"./sk.js": 31266,
-	"./sl": 74699,
-	"./sl.js": 74699,
-	"./sq": 69728,
-	"./sq.js": 69728,
-	"./sr": 87129,
-	"./sr-cyrl": 55000,
-	"./sr-cyrl.js": 55000,
-	"./sr.js": 87129,
-	"./ss": 74346,
-	"./ss.js": 74346,
-	"./sv": 9877,
-	"./sv.js": 9877,
-	"./sw": 918,
-	"./sw.js": 918,
-	"./ta": 24787,
-	"./ta.js": 24787,
-	"./te": 6199,
-	"./te.js": 6199,
-	"./tet": 91851,
-	"./tet.js": 91851,
-	"./tg": 33881,
-	"./tg.js": 33881,
-	"./th": 87828,
-	"./th.js": 87828,
-	"./tk": 99677,
-	"./tk.js": 99677,
-	"./tl-ph": 29253,
-	"./tl-ph.js": 29253,
-	"./tlh": 95586,
-	"./tlh.js": 95586,
-	"./tr": 17254,
-	"./tr.js": 17254,
-	"./tzl": 61192,
-	"./tzl.js": 61192,
-	"./tzm": 69631,
-	"./tzm-latn": 72841,
-	"./tzm-latn.js": 72841,
-	"./tzm.js": 69631,
-	"./ug-cn": 71720,
-	"./ug-cn.js": 71720,
-	"./uk": 28048,
-	"./uk.js": 28048,
-	"./ur": 86751,
-	"./ur.js": 86751,
-	"./uz": 96343,
-	"./uz-latn": 60513,
-	"./uz-latn.js": 60513,
-	"./uz.js": 96343,
-	"./vi": 44821,
-	"./vi.js": 44821,
-	"./x-pseudo": 23973,
-	"./x-pseudo.js": 23973,
-	"./yo": 15000,
-	"./yo.js": 15000,
-	"./zh-cn": 43762,
-	"./zh-cn.js": 43762,
-	"./zh-hk": 9246,
-	"./zh-hk.js": 9246,
-	"./zh-mo": 41107,
-	"./zh-mo.js": 41107,
-	"./zh-tw": 79014,
-	"./zh-tw.js": 79014
+	"./af": 25177,
+	"./af.js": 25177,
+	"./am-et": 94096,
+	"./am-et.js": 94096,
+	"./ar": 61509,
+	"./ar-dz": 41488,
+	"./ar-dz.js": 41488,
+	"./ar-kw": 58676,
+	"./ar-kw.js": 58676,
+	"./ar-ly": 42353,
+	"./ar-ly.js": 42353,
+	"./ar-ma": 24496,
+	"./ar-ma.js": 24496,
+	"./ar-ps": 6947,
+	"./ar-ps.js": 6947,
+	"./ar-sa": 82682,
+	"./ar-sa.js": 82682,
+	"./ar-tn": 89756,
+	"./ar-tn.js": 89756,
+	"./ar.js": 61509,
+	"./az": 95533,
+	"./az.js": 95533,
+	"./be": 28959,
+	"./be.js": 28959,
+	"./bg": 47777,
+	"./bg.js": 47777,
+	"./bm": 54903,
+	"./bm.js": 54903,
+	"./bn": 61290,
+	"./bn-bd": 17357,
+	"./bn-bd.js": 17357,
+	"./bn.js": 61290,
+	"./bo": 31545,
+	"./bo.js": 31545,
+	"./br": 11470,
+	"./br.js": 11470,
+	"./bs": 44429,
+	"./bs.js": 44429,
+	"./ca": 7306,
+	"./ca.js": 7306,
+	"./cs": 56464,
+	"./cs.js": 56464,
+	"./cv": 73635,
+	"./cv.js": 73635,
+	"./cy": 64226,
+	"./cy.js": 64226,
+	"./da": 93601,
+	"./da.js": 93601,
+	"./de": 77853,
+	"./de-at": 26111,
+	"./de-at.js": 26111,
+	"./de-ch": 54697,
+	"./de-ch.js": 54697,
+	"./de.js": 77853,
+	"./dv": 60708,
+	"./dv.js": 60708,
+	"./el": 54691,
+	"./el.js": 54691,
+	"./en-au": 53872,
+	"./en-au.js": 53872,
+	"./en-ca": 28298,
+	"./en-ca.js": 28298,
+	"./en-gb": 56195,
+	"./en-gb.js": 56195,
+	"./en-ie": 66584,
+	"./en-ie.js": 66584,
+	"./en-il": 65543,
+	"./en-il.js": 65543,
+	"./en-in": 9033,
+	"./en-in.js": 9033,
+	"./en-nz": 79402,
+	"./en-nz.js": 79402,
+	"./en-sg": 43004,
+	"./en-sg.js": 43004,
+	"./eo": 32934,
+	"./eo.js": 32934,
+	"./es": 97650,
+	"./es-do": 20838,
+	"./es-do.js": 20838,
+	"./es-mx": 17730,
+	"./es-mx.js": 17730,
+	"./es-us": 56575,
+	"./es-us.js": 56575,
+	"./es.js": 97650,
+	"./et": 3035,
+	"./et.js": 3035,
+	"./eu": 3508,
+	"./eu.js": 3508,
+	"./fa": 119,
+	"./fa.js": 119,
+	"./fi": 90527,
+	"./fi.js": 90527,
+	"./fil": 95995,
+	"./fil.js": 95995,
+	"./fo": 52477,
+	"./fo.js": 52477,
+	"./fr": 85498,
+	"./fr-ca": 26435,
+	"./fr-ca.js": 26435,
+	"./fr-ch": 37892,
+	"./fr-ch.js": 37892,
+	"./fr.js": 85498,
+	"./fy": 37071,
+	"./fy.js": 37071,
+	"./ga": 41734,
+	"./ga.js": 41734,
+	"./gd": 70217,
+	"./gd.js": 70217,
+	"./gl": 77329,
+	"./gl.js": 77329,
+	"./gom-deva": 32124,
+	"./gom-deva.js": 32124,
+	"./gom-latn": 93383,
+	"./gom-latn.js": 93383,
+	"./gu": 95050,
+	"./gu.js": 95050,
+	"./he": 11713,
+	"./he.js": 11713,
+	"./hi": 43861,
+	"./hi.js": 43861,
+	"./hr": 26308,
+	"./hr.js": 26308,
+	"./hu": 90609,
+	"./hu.js": 90609,
+	"./hy-am": 17160,
+	"./hy-am.js": 17160,
+	"./id": 74063,
+	"./id.js": 74063,
+	"./is": 89374,
+	"./is.js": 89374,
+	"./it": 10764,
+	"./it-ch": 21827,
+	"./it-ch.js": 21827,
+	"./it.js": 10764,
+	"./ja": 23827,
+	"./ja.js": 23827,
+	"./jv": 89722,
+	"./jv.js": 89722,
+	"./ka": 41794,
+	"./ka.js": 41794,
+	"./kk": 27088,
+	"./kk.js": 27088,
+	"./km": 96870,
+	"./km.js": 96870,
+	"./kn": 84451,
+	"./kn.js": 84451,
+	"./ko": 63164,
+	"./ko.js": 63164,
+	"./ku": 98174,
+	"./ku-kmr": 28562,
+	"./ku-kmr.js": 28562,
+	"./ku.js": 98174,
+	"./ky": 78474,
+	"./ky.js": 78474,
+	"./lb": 79680,
+	"./lb.js": 79680,
+	"./lo": 15867,
+	"./lo.js": 15867,
+	"./lt": 45766,
+	"./lt.js": 45766,
+	"./lv": 69532,
+	"./lv.js": 69532,
+	"./me": 58076,
+	"./me.js": 58076,
+	"./mi": 41848,
+	"./mi.js": 41848,
+	"./mk": 30306,
+	"./mk.js": 30306,
+	"./ml": 73739,
+	"./ml.js": 73739,
+	"./mn": 99053,
+	"./mn.js": 99053,
+	"./mr": 86169,
+	"./mr.js": 86169,
+	"./ms": 73386,
+	"./ms-my": 92297,
+	"./ms-my.js": 92297,
+	"./ms.js": 73386,
+	"./mt": 77075,
+	"./mt.js": 77075,
+	"./my": 72264,
+	"./my.js": 72264,
+	"./nb": 22274,
+	"./nb.js": 22274,
+	"./ne": 8235,
+	"./ne.js": 8235,
+	"./nl": 92572,
+	"./nl-be": 43784,
+	"./nl-be.js": 43784,
+	"./nl.js": 92572,
+	"./nn": 54566,
+	"./nn.js": 54566,
+	"./oc-lnc": 69330,
+	"./oc-lnc.js": 69330,
+	"./pa-in": 29849,
+	"./pa-in.js": 29849,
+	"./pl": 94418,
+	"./pl.js": 94418,
+	"./ps": 57347,
+	"./ps.js": 57347,
+	"./pt": 79834,
+	"./pt-br": 48303,
+	"./pt-br.js": 48303,
+	"./pt.js": 79834,
+	"./ro": 24457,
+	"./ro.js": 24457,
+	"./ru": 82271,
+	"./ru.js": 82271,
+	"./sd": 1221,
+	"./sd.js": 1221,
+	"./se": 33478,
+	"./se.js": 33478,
+	"./si": 17538,
+	"./si.js": 17538,
+	"./sk": 5784,
+	"./sk.js": 5784,
+	"./sl": 46637,
+	"./sl.js": 46637,
+	"./sq": 86794,
+	"./sq.js": 86794,
+	"./sr": 45719,
+	"./sr-cyrl": 3322,
+	"./sr-cyrl.js": 3322,
+	"./sr.js": 45719,
+	"./ss": 56000,
+	"./ss.js": 56000,
+	"./sv": 41011,
+	"./sv.js": 41011,
+	"./sw": 40748,
+	"./sw.js": 40748,
+	"./ta": 11025,
+	"./ta.js": 11025,
+	"./te": 11885,
+	"./te.js": 11885,
+	"./tet": 28861,
+	"./tet.js": 28861,
+	"./tg": 86571,
+	"./tg.js": 86571,
+	"./th": 55802,
+	"./th.js": 55802,
+	"./tk": 59527,
+	"./tk.js": 59527,
+	"./tl-ph": 29231,
+	"./tl-ph.js": 29231,
+	"./tlh": 31052,
+	"./tlh.js": 31052,
+	"./tr": 85096,
+	"./tr.js": 85096,
+	"./tzl": 79846,
+	"./tzl.js": 79846,
+	"./tzm": 81765,
+	"./tzm-latn": 97711,
+	"./tzm-latn.js": 97711,
+	"./tzm.js": 81765,
+	"./ug-cn": 48414,
+	"./ug-cn.js": 48414,
+	"./uk": 16618,
+	"./uk.js": 16618,
+	"./ur": 57777,
+	"./ur.js": 57777,
+	"./uz": 57609,
+	"./uz-latn": 72475,
+	"./uz-latn.js": 72475,
+	"./uz.js": 57609,
+	"./vi": 21135,
+	"./vi.js": 21135,
+	"./x-pseudo": 64051,
+	"./x-pseudo.js": 64051,
+	"./yo": 82218,
+	"./yo.js": 82218,
+	"./zh-cn": 52648,
+	"./zh-cn.js": 52648,
+	"./zh-hk": 1632,
+	"./zh-hk.js": 1632,
+	"./zh-mo": 31541,
+	"./zh-mo.js": 31541,
+	"./zh-tw": 50304,
+	"./zh-tw.js": 50304
 };
 
 
@@ -321,16 +321,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var _core_ABFactoryCore__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./core/ABFactoryCore */ 66124);
-/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lodash */ 84529);
+/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lodash */ 2543);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! moment */ 41655);
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! moment */ 95093);
 /* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var nanoid__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! nanoid */ 27869);
-/* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! uuid */ 15460);
+/* harmony import */ var nanoid__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! nanoid */ 44329);
+/* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! uuid */ 18562);
 /* harmony import */ var _utils_performance__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../utils/performance */ 76431);
 /* harmony import */ var _platform_FilterComplex__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./platform/FilterComplex */ 46334);
 /* harmony import */ var _platform_views_ABViewPopupSortFields__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./platform/views/ABViewPopupSortFields */ 49000);
-/* harmony import */ var papaparse__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! papaparse */ 24691);
+/* harmony import */ var papaparse__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! papaparse */ 44809);
 /* harmony import */ var papaparse__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(papaparse__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _config_Config_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../config/Config.js */ 97970);
 /* harmony import */ var _resources_Account_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../resources/Account.js */ 42674);
@@ -11797,7 +11797,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (/* binding */ ABProcessCore)
 /* harmony export */ });
 /* harmony import */ var _platform_ABMLClass_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../platform/ABMLClass.js */ 72982);
-/* harmony import */ var lodash_concat_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lodash/concat.js */ 53144);
+/* harmony import */ var lodash_concat_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lodash/concat.js */ 92078);
 /* harmony import */ var lodash_concat_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash_concat_js__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _platform_process_tasks_ABProcessTaskSubProcess_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../platform/process/tasks/ABProcessTaskSubProcess.js */ 58317);
 
@@ -12851,8 +12851,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _platform_mobile_ABMobileViewLabel_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewLabel.js */ 521);
 /* harmony import */ var _platform_mobile_ABMobileViewGrid_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewGrid.js */ 69871);
 /* harmony import */ var _platform_mobile_ABMobileViewMenu_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewMenu.js */ 4292);
-/* harmony import */ var _platform_mobile_ABMobileViewList_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewList.js */ 53767);
-/* harmony import */ var _platform_mobile_ABMobileViewTimeline_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewTimeline.js */ 41768);
+/* harmony import */ var _platform_mobile_ABMobileViewDetail_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewDetail.js */ 62282);
+/* harmony import */ var _platform_mobile_ABMobileViewList_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewList.js */ 53767);
+/* harmony import */ var _platform_mobile_ABMobileViewTimeline_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../platform/mobile/ABMobileViewTimeline.js */ 41768);
+
 
 
 
@@ -12911,8 +12913,9 @@ var Views = {};
    _platform_mobile_ABMobileViewLabel_js__WEBPACK_IMPORTED_MODULE_18__["default"],
    _platform_mobile_ABMobileViewGrid_js__WEBPACK_IMPORTED_MODULE_19__["default"],
    _platform_mobile_ABMobileViewMenu_js__WEBPACK_IMPORTED_MODULE_20__["default"],
-   _platform_mobile_ABMobileViewList_js__WEBPACK_IMPORTED_MODULE_21__["default"],
-   _platform_mobile_ABMobileViewTimeline_js__WEBPACK_IMPORTED_MODULE_22__["default"],
+   _platform_mobile_ABMobileViewDetail_js__WEBPACK_IMPORTED_MODULE_21__["default"],
+   _platform_mobile_ABMobileViewList_js__WEBPACK_IMPORTED_MODULE_22__["default"],
+   _platform_mobile_ABMobileViewTimeline_js__WEBPACK_IMPORTED_MODULE_23__["default"],
 ].forEach((v) => {
    if (v.default?.common) {
       v = v.default;
@@ -21509,12 +21512,25 @@ class ABMobileViewCore extends _platform_ABMLClass_js__WEBPACK_IMPORTED_MODULE_0
       }
 
       // default value for our label
-      if (this.label == "?label?") {
-         if (this.parent) {
-            this.label =
-               this.parent.label +
-               "." +
-               (this.field?.()?.columnName ?? this.defaults.key);
+      // Older saves stored the generated "<parent label>.<columnName>" label,
+      // so treat a label with that prefix like "no label" too.
+      const parentLabel = this.parent?.label;
+      const looksGenerated =
+         this.label == "?label?" ||
+         (typeof parentLabel == "string" &&
+            typeof this.label == "string" &&
+            this.label.startsWith(`${parentLabel}.`));
+      if (looksGenerated && this.parent) {
+         const field = this.field?.();
+         const generated = `${parentLabel}.${
+            field?.columnName ?? this.defaults.key
+         }`;
+         if (this.label == "?label?" || this.label == generated) {
+            // Form items show their label next to the input, so use the
+            // field's own label rather than the generated one.
+            const form = this.parentFormComponent();
+            const isFormItem = form != null && form !== this;
+            this.label = (isFormItem && field?.label) || generated;
          }
       }
 
@@ -22358,6 +22374,112 @@ class ABViewCustomCore extends _platform_mobile_ABMobileView_js__WEBPACK_IMPORTE
    get wantsAdd() {
       // we do if we have a setting for linkPageAdd
       return this.settings.wantsAdd ?? false;
+   }
+}
+
+
+/***/ },
+
+/***/ 90281
+/*!**********************************************************!*\
+  !*** ./AppBuilder/core/mobile/ABMobileViewDetailCore.js ***!
+  \**********************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewDetailCore)
+/* harmony export */ });
+/* harmony import */ var _platform_mobile_ABMobileView_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../platform/mobile/ABMobileView.js */ 94463);
+
+
+const ABViewDetailPropertyComponentDefaults = {
+   dataviewID: null,
+   // {string} ABDataCollection.id. We show its cursor record.
+   fields: [],
+   // {array} the fields to show, in order:
+   // {
+   //    fieldID: {string} ABField.id on the datacollection's object,
+   //    style: {string} "normal" | "title" | "total",
+   //       normal: label on the left, value on the right
+   //       title:  the value as a large heading (no label)
+   //       total:  a colored bar with the label and value
+   // }
+   showLabel: 1,
+   // {bool} show the field labels for "normal" rows
+   emptyText: "",
+   // {string} text to show when there is no cursor record
+};
+
+const STYLES = ["normal", "title", "total"];
+
+const ABViewDefaults = {
+   key: "mobile-detail", // {string} unique key for this view
+   icon: "file-text-o", // {string} fa-[icon] reference for this view
+   labelKey: "Detail", // {string} the multilingual label key for the class label
+};
+
+class ABMobileViewDetailCore extends _platform_mobile_ABMobileView_js__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   constructor(values, application, parent, defaultValues) {
+      super(values, application, parent, defaultValues || ABViewDefaults);
+   }
+
+   static common() {
+      return ABViewDefaults;
+   }
+
+   static defaultValues() {
+      return ABViewDetailPropertyComponentDefaults;
+   }
+
+   /**
+    * @method componentList
+    * return the list of components available on this view to display in the editor.
+    */
+   componentList() {
+      return [];
+   }
+
+   fromValues(values) {
+      super.fromValues(values);
+
+      const D = ABViewDetailPropertyComponentDefaults;
+      if (!Array.isArray(this.settings.fields)) this.settings.fields = [];
+      if (this.settings.showLabel === undefined) {
+         this.settings.showLabel = D.showLabel;
+      }
+      this.settings.showLabel = parseInt(this.settings.showLabel) ? 1 : 0;
+      this.settings.emptyText = this.settings.emptyText || D.emptyText;
+
+      // we are not allowed to have sub views:
+      this._views = [];
+   }
+
+   toObj() {
+      const obj = super.toObj();
+      obj.viewIDs = [];
+      return obj;
+   }
+
+   /**
+    * @method detailFields()
+    * return the fields to show, in order, with their style.
+    * Unknown field ids are skipped.
+    * @return {array} [{ field: {ABField}, style: {string} }]
+    */
+   detailFields() {
+      const object = this.datacollection?.datasource;
+      if (!object) return [];
+
+      return (this.settings.fields || [])
+         .map((f) => {
+            const field = object.fieldByID(f.fieldID);
+            if (!field) return null;
+            const style = STYLES.indexOf(f.style) > -1 ? f.style : "normal";
+            return { field, style };
+         })
+         .filter((f) => f);
    }
 }
 
@@ -31923,7 +32045,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ ABClassApplication)
 /* harmony export */ });
-/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ 84529);
+/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ 2543);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _core_ABApplicationCore_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../core/ABApplicationCore.js */ 43872);
 /* harmony import */ var _views_ABViewPage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./views/ABViewPage */ 44);
@@ -32376,7 +32498,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ ABClassApplicationMobile)
 /* harmony export */ });
-/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ 84529);
+/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ 2543);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _core_ABApplicationMobileCore_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../core/ABApplicationMobileCore.js */ 25618);
 /* harmony import */ var _mobile_ABMobilePage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./mobile/ABMobilePage */ 38241);
@@ -33526,7 +33648,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ ABEmitter)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 /**
  * ABEmitter
@@ -35787,7 +35909,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ ABObjectApi)
 /* harmony export */ });
-/* harmony import */ var atomicjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! atomicjs */ 33005);
+/* harmony import */ var atomicjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! atomicjs */ 70471);
 /* harmony import */ var atomicjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(atomicjs__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _core_ABObjectApiCore__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../core/ABObjectApiCore */ 41227);
 
@@ -46235,6 +46357,41 @@ class ABMobileViewCustom extends _core_mobile_ABMobileViewCustomCore__WEBPACK_IM
 
 /***/ },
 
+/***/ 62282
+/*!**********************************************************!*\
+  !*** ./AppBuilder/platform/mobile/ABMobileViewDetail.js ***!
+  \**********************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ABMobileViewDetail)
+/* harmony export */ });
+/* harmony import */ var _core_mobile_ABMobileViewDetailCore__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../core/mobile/ABMobileViewDetailCore */ 90281);
+
+
+class ABMobileViewDetail extends _core_mobile_ABMobileViewDetailCore__WEBPACK_IMPORTED_MODULE_0__["default"] {
+   warningsEval() {
+      super.warningsEval();
+
+      if (!this.settings.dataviewID) {
+         this.warningsMessage("has no data source.");
+         return;
+      }
+
+      const picked = (this.settings.fields || []).length;
+      if (picked == 0) {
+         this.warningsMessage("has no fields selected.");
+      } else if (this.detailFields().length < picked) {
+         this.warningsMessage("has fields that are not on the data source.");
+      }
+   }
+}
+
+
+/***/ },
+
 /***/ 57753
 /*!********************************************************!*\
   !*** ./AppBuilder/platform/mobile/ABMobileViewForm.js ***!
@@ -55064,7 +55221,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ABViewComponent__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./ABViewComponent */ 23687);
 /* harmony import */ var _ABViewPopupSortFields__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../ABViewPopupSortFields */ 49000);
 /* harmony import */ var _viewProperties_ABViewPropertyFilterData__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../viewProperties/ABViewPropertyFilterData */ 95889);
-/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! lodash */ 84529);
+/* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! lodash */ 2543);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_3__);
 
 
@@ -65023,7 +65180,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 
 
@@ -65390,7 +65547,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _utils_performance__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/performance */ 76431);
 /* harmony import */ var _NetworkRest__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./NetworkRest */ 82637);
@@ -65945,9 +66102,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var atomicjs_dist_atomic_min_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! atomicjs/dist/atomic.min.js */ 3447);
+/* harmony import */ var atomicjs_dist_atomic_min_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! atomicjs/dist/atomic.min.js */ 14073);
 /* harmony import */ var atomicjs_dist_atomic_min_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(atomicjs_dist_atomic_min_js__WEBPACK_IMPORTED_MODULE_1__);
 /*
  * NetworkRest.js
@@ -66702,7 +66859,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _StorageLocal_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./StorageLocal.js */ 72261);
 
@@ -66772,7 +66929,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 /*
  * StorageLocal
@@ -66859,7 +67016,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 64785);
+/* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ 37007);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _config_Config_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../config/Config.js */ 97970);
 
@@ -68258,7 +68415,7 @@ class ABCustomTinyMCE extends _lazyComponent_js__WEBPACK_IMPORTED_MODULE_0__["de
    async init() {
       if (this.initialized) return;
 
-      await Promise.all(/*! import() */[__webpack_require__.e("tinymce-vendors-node_modules_tinymce_icons_default_index_js-node_modules_tinymce_models_dom_i-abe8e5"), __webpack_require__.e("tinymce-js_webix_extras_tinymce_js")]).then(__webpack_require__.bind(__webpack_require__, /*! ../js/webix/extras/tinymce.js */ 82634));
+      await Promise.all(/*! import() */[__webpack_require__.e("tinymce-vendors-node_modules_tinymce_skins_content_default_content_min_css-node_modules_tinym-62795b"), __webpack_require__.e("tinymce-js_webix_extras_tinymce_js")]).then(__webpack_require__.bind(__webpack_require__, /*! ../js/webix/extras/tinymce.js */ 82634));
       this.initialized = true;
    }
 }
@@ -68419,4 +68576,4 @@ module.exports = class ABCustomEditList {
 /***/ }
 
 }]);
-//# sourceMappingURL=AB.403f76cd6b3e6f8624d1.js.map
+//# sourceMappingURL=AB.bc7aaf6fadfc2be79bdf.js.map

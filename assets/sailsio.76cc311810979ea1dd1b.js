@@ -8,9 +8,9 @@
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var sails_io_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! sails.io.js */ 2402);
+/* harmony import */ var sails_io_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! sails.io.js */ 82440);
 /* harmony import */ var sails_io_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(sails_io_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var socket_io_client__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! socket.io-client */ 11004);
+/* harmony import */ var socket_io_client__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! socket.io-client */ 57698);
 /* harmony import */ var socket_io_client__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(socket_io_client__WEBPACK_IMPORTED_MODULE_1__);
 
 
@@ -45,4 +45,4 @@ io.socket.on("connect", fnConnect);
 /******/ var __webpack_exports__ = __webpack_require__.O();
 /******/ }
 ]);
-//# sourceMappingURL=sailsio.bd6942ffde5fc1f7ec30.js.map
+//# sourceMappingURL=sailsio.76cc311810979ea1dd1b.js.map
